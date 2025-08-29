@@ -3,7 +3,7 @@ const express = require("express");
 const app = express();
 app.use(express.json());
 
-// ---- YOUR DETAILS (edit these 4 or use env vars below) ----
+
 const FULL_NAME_LOWER = (process.env.FULL_NAME_LOWER || "Kashish Hussain").toLowerCase(); // lowercase, underscores
 const DOB_DDMMYYYY    = process.env.DOB_DDMMYYYY || "24062004";                    // ddmmyyyy
 const EMAIL           = process.env.EMAIL || "kashish24hussain@gmail.com";
